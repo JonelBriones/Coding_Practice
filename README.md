@@ -12,3 +12,4 @@ A progressive course in C++ and React (TypeScript). Each day has a new lesson th
 | Day | C++ | React | Status |
 |---|---|---|---|
 | 01 | [Variables, types, I/O](cpp/day-01-variables-and-io/lesson.md) | [Components and JSX](react/day-01-components-and-jsx/lesson.md) | In progress |
+| 02 | [Conditionals](cpp/day-02-conditionals/lesson.md) | [Props](react/day-02-props/lesson.md) | Not started |
